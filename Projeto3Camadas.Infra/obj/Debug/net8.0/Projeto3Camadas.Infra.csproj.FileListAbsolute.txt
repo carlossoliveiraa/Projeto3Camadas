@@ -1,0 +1,15 @@
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\bin\Debug\net8.0\Projeto3Camadas.Infra.deps.json
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\bin\Debug\net8.0\Projeto3Camadas.Infra.dll
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\bin\Debug\net8.0\Projeto3Camadas.Infra.pdb
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\bin\Debug\net8.0\Projeto3Camadas.Application.dll
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\bin\Debug\net8.0\Projeto3Camadas.Application.pdb
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\Projeto3Camadas.Infra.csproj.AssemblyReference.cache
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\Projeto3Camadas.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\Projeto3Camadas.Infra.AssemblyInfoInputs.cache
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\Projeto3Camadas.Infra.AssemblyInfo.cs
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\Projeto3Camadas.Infra.csproj.CoreCompileInputs.cache
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\Projeto3.E1F6D6E2.Up2Date
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\Projeto3Camadas.Infra.dll
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\refint\Projeto3Camadas.Infra.dll
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\Projeto3Camadas.Infra.pdb
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Infra\obj\Debug\net8.0\ref\Projeto3Camadas.Infra.dll

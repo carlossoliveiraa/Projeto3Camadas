@@ -1,0 +1,12 @@
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\bin\Debug\net8.0\Projeto3Camadas.Application.deps.json
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\bin\Debug\net8.0\Projeto3Camadas.Application.dll
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\bin\Debug\net8.0\Projeto3Camadas.Application.pdb
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\Projeto3Camadas.Application.csproj.AssemblyReference.cache
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\Projeto3Camadas.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\Projeto3Camadas.Application.AssemblyInfoInputs.cache
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\Projeto3Camadas.Application.AssemblyInfo.cs
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\Projeto3Camadas.Application.csproj.CoreCompileInputs.cache
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\Projeto3Camadas.Application.dll
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\refint\Projeto3Camadas.Application.dll
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\Projeto3Camadas.Application.pdb
+C:\Projetos\Projeto3Camadas\Projeto3Camadas.Application\obj\Debug\net8.0\ref\Projeto3Camadas.Application.dll

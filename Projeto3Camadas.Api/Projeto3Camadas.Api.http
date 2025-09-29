@@ -1,0 +1,6 @@
+@Projeto3Camadas.Api_HostAddress = http://localhost:5109
+
+GET {{Projeto3Camadas.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
